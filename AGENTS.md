@@ -1,2 +1,3 @@
 - A chaque mise à jour du code il faut écrire à la fin de la conversation un commentaire de commit court qui décrit la mise à jour.
 - Si je te dis "sers le site", je veux que tu lances un sterveur web PHP pour servir le site
+- Si je te dis "sers le site et édite xxx" sers le site et ouvre le lien (ou donne le lien) de l'éditeur ouvert sur la composition nommée xxx du prohet (ou un nom similaire s'en approchant)

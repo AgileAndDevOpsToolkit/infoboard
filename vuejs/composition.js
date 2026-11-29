@@ -4,12 +4,12 @@ window.INFOBOARD_COMPOSITION = {
   "version": 1,
   "title": "",
   "background": "#ffffff",
-  "exportedAt": "2026-11-26T13:41:44.792Z",
+  "exportedAt": "2026-11-29T11:37:00.620Z",
   "bounds": {
     "x": -3796.6,
-    "y": -1355.5,
+    "y": -2176.6,
     "w": 1893,
-    "h": 3880.7
+    "h": 4701.8
   },
   "elements": [
     {
@@ -183,7 +183,29 @@ window.INFOBOARD_COMPOSITION = {
       "w": 800,
       "h": 450,
       "src": "images/resume-directives-vue-js.png",
-      "alt": "Résumé Directives Vue.js"
+      "alt": "resume directives vue js"
+    },
+    {
+      "id": "irj531h0fuk",
+      "type": "image",
+      "x": -3317.6,
+      "y": -2031.8,
+      "w": 800,
+      "h": 450,
+      "src": "images/infographie-des-bases-de-vue-js.png",
+      "alt": "Infographie des bases de Vue.js"
+    },
+    {
+      "id": "trk1vrv1mn5",
+      "type": "text",
+      "x": -3420.1,
+      "y": -2176.6,
+      "w": 1068,
+      "h": 111,
+      "text": "Résumé des connaissances",
+      "fontSize": 84,
+      "color": "#1c2230",
+      "bold": true
     }
   ]
 };
