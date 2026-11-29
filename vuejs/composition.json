@@ -3,19 +3,19 @@
   "version": 1,
   "title": "",
   "background": "#ffffff",
-  "exportedAt": "2026-11-29T11:37:00.620Z",
+  "exportedAt": "2026-11-29T11:45:30.707Z",
   "bounds": {
     "x": -3796.6,
     "y": -2176.6,
     "w": 1893,
-    "h": 4701.8
+    "h": 5409.1
   },
   "elements": [
     {
       "id": "iuubmd2qbu3",
       "type": "image",
-      "x": -3796.6,
-      "y": 784.3,
+      "x": -3771.3,
+      "y": 1455.9,
       "w": 800,
       "h": 450,
       "src": "images/les-evenements-en-vuejs.png",
@@ -24,8 +24,8 @@
     {
       "id": "iuvj6yrne6p",
       "type": "image",
-      "x": -3793.1,
-      "y": 2075.2,
+      "x": -3786.1,
+      "y": 2782.5,
       "w": 800,
       "h": 450,
       "src": "images/infographie-json.png",
@@ -34,8 +34,8 @@
     {
       "id": "iuw4ht5vzu8",
       "type": "image",
-      "x": -3796.6,
-      "y": 1425.7,
+      "x": -3786.1,
+      "y": 2104.9,
       "w": 800,
       "h": 451,
       "src": "images/fleche-violette-vers-package-lock-json-2.png",
@@ -44,8 +44,8 @@
     {
       "id": "iuxalkl7srl",
       "type": "image",
-      "x": -2947.1,
-      "y": 784.3,
+      "x": -2921.8,
+      "y": 1455.9,
       "w": 800,
       "h": 450,
       "src": "images/actions-et-evenements-dans-vue-js.png",
@@ -141,8 +141,8 @@
     {
       "id": "ttfw5jftiya",
       "type": "text",
-      "x": -3796.6,
-      "y": 673.3,
+      "x": -3771.3,
+      "y": 1344.9,
       "w": 1279,
       "h": 111,
       "text": "Événements et actions en Vue.js",
@@ -153,8 +153,8 @@
     {
       "id": "ttjtlfmttf6",
       "type": "text",
-      "x": -3796.6,
-      "y": 1293.4,
+      "x": -3786.1,
+      "y": 1993.9,
       "w": 322,
       "h": 111,
       "text": "Node.js",
@@ -165,8 +165,8 @@
     {
       "id": "ttkcp05avp1",
       "type": "text",
-      "x": -3796.6,
-      "y": 1964.2,
+      "x": -3786.1,
+      "y": 2671.5,
       "w": 366,
       "h": 111,
       "text": "Calls API",
@@ -202,6 +202,28 @@
       "w": 1068,
       "h": 111,
       "text": "Résumé des connaissances",
+      "fontSize": 84,
+      "color": "#1c2230",
+      "bold": true
+    },
+    {
+      "id": "irsc0t3crej",
+      "type": "image",
+      "x": -3771.3,
+      "y": 788.3,
+      "w": 800,
+      "h": 450,
+      "src": "images/infographie-composant-vuejs.png",
+      "alt": "Infographie composant VueJS"
+    },
+    {
+      "id": "trsidcbfi65",
+      "type": "text",
+      "x": -3771.3,
+      "y": 677.3,
+      "w": 768,
+      "h": 111,
+      "text": "Composants VueJS",
       "fontSize": 84,
       "color": "#1c2230",
       "bold": true
