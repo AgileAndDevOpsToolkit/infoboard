@@ -1,0 +1,1 @@
+- Page d'accueil : ajouter dans la page d'accueil les liens vers les boards présents en local
