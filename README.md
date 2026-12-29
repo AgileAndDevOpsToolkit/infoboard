@@ -1,5 +1,11 @@
 # Infoboard
 
+**Site en ligne (GitHub Pages) : <https://agileanddevopstoolkit.github.io/infoboard/>**
+
+- Composition [iadev](https://agileanddevopstoolkit.github.io/infoboard/?c=iadev/)
+- Composition [vuejs](https://agileanddevopstoolkit.github.io/infoboard/?c=vuejs/)
+- [Éditeur](https://agileanddevopstoolkit.github.io/infoboard/infoboard-editeur.html)
+
 Deux applications web 100 % front, chacune dans **un seul fichier HTML** (sans dépendance, sans serveur applicatif, sans appel à un service externe) :
 
 | Fichier | Rôle |
